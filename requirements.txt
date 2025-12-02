@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+python-dotenv
+openpyxl
+xlrd==1.2.0
